@@ -1,0 +1,53 @@
+{
+  "name": "dsh-liangpv-time",
+  "version": "0.2.0",
+  "description": "A 22px titlebar pill that reads 梁文峰时间 during Beijing work hours and 梁文谷时间 otherwise.",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TJC326/dsh-liangpv-time.git"
+  },
+  "homepage": "https://github.com/TJC326/dsh-liangpv-time#readme",
+  "bugs": {
+    "url": "https://github.com/TJC326/dsh-liangpv-time/issues"
+  },
+  "author": "TJC326",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.3"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "titlebar",
+    "beijing-time"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test/time.test.mjs"
+  }
+}

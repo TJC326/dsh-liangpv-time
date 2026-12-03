@@ -1,0 +1,7 @@
+# The dsh-liangpv-time bundle patch: one Loader row whose Host half is an empty
+# seat and whose browser half is the titlebar pill served through
+# exports["./client"]. Installing this bundle selects this layer, so the pill
+# appears without any hand edit of the profile's cordis.patch.yml.
+- insert:
+    - id: ui-liangpv-time
+      name: dsh-liangpv-time
